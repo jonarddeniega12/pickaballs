@@ -82,10 +82,10 @@ body.tv main,body.master main{max-width:none;padding:0}
 .tvg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2em;padding:.45em 1.2em 0}.tvl h3{font-size:1.45em;color:var(--lime);padding:.3em 0 .1em}
 .tvs1{font-size:1.75em;line-height:1.2;margin:.42em 0 0 .69em;padding:.02em .7em .08em;align-self:flex-start;background:var(--ball);color:var(--navy);transform:skewX(-12deg)}.tvs1.wh{background:#fff;margin-top:.3em}
 .tvg h2{font-size:1.7em;gap:.3em;display:flex;justify-content:space-between;align-items:center;height:1.25em;white-space:nowrap;text-shadow:0 .06em .15em #000}.tvg .tag{text-shadow:none;font:700 .55em/1.5 Barlow,sans-serif}
-.tvg .c3{margin:.3em 0;height:12.3em}
+.tvg .c3{margin:.3em 0;height:11.2em}
 .tvo{font-size:1.02em;color:#dfe6ff;height:1.35em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tvr{color:#fff;display:grid;grid-template-columns:1.75em 1fr 2.4em 1fr;gap:.2em;align-items:center;height:1.74em;margin-top:.07em;font:600 1.34em/1 "Barlow Condensed",Barlow,sans-serif;padding:0 .3em;white-space:nowrap;background:#1b2448;border-radius:.25em}
-.tvr>*{line-height:1.4;overflow:hidden;text-overflow:ellipsis}.tvr>span:first-child{color:#c3cdf0}.tvr>:nth-child(2){text-align:right}.tvr>:nth-child(3){text-align:center;font-weight:700}
+.tvr{color:#fff;display:grid;grid-template-columns:1.8em 1fr 2.7em 1fr;gap:.2em;align-items:center;height:2em;margin-top:.07em;font:600 1.22em/1 "Barlow Condensed",Barlow,sans-serif;padding:0 .3em;white-space:nowrap;background:#1b2448;border-radius:.25em}
+.tvr>*{line-height:1.02;overflow:hidden;text-overflow:ellipsis}.tvr i{display:block;font-style:normal;font-size:.76em;line-height:1.22;color:#d5dcf6}.tvr>span:first-child{color:#c3cdf0}.tvr>:nth-child(2){text-align:right}.tvr>:nth-child(3){text-align:center;font-weight:700}
 .tvr.nx{background:#34408a;box-shadow:inset 0 0 0 .09em var(--lime)}.tvr .win{color:var(--lime)}.tvr.wait{color:#a9b3d4;background:#121938}
 .tvk{background:var(--glass);box-shadow:var(--rim);padding:.35em .4em .4em;margin-top:.5em;border-radius:.5em}.tvk h3{font-size:1.3em;padding:0 .3em .1em}
 .tvs{display:grid;grid-template-columns:1.7em 1fr 4em 3em;align-items:center;height:1.5em;font:600 1.26em/1 "Barlow Condensed",Barlow,sans-serif;padding:0 .3em}.tvs>:nth-child(n+3){text-align:right}
@@ -132,6 +132,16 @@ div.tl{min-height:120px;justify-content:center}.til .mn{min-height:50px;font-siz
 .now .act{margin-top:10px}.now .act .go{flex:1 1 120px;min-height:52px}.now.calling .act .go{background:var(--navy);color:var(--lime)}.now .act button:not(.go){background:#ffffff24;color:inherit}.now.calling .act button:not(.go){background:#0a0f261f}.now.calling .tag{background:var(--navy);color:#fff}
 .q{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:#1a2244;border-radius:10px;margin-top:7px;padding:6px 12px}.q>button:first-child{background:none;text-align:left;padding:4px 0;line-height:1.35}.q small{display:block;color:var(--dim);font-weight:500}.q button:disabled{opacity:.45;cursor:default}
 
+/* awards */
+.aws{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:14px}
+.aw{padding:16px;border-radius:18px;border:1px solid transparent;background:linear-gradient(150deg,#2b3472f0,#171f47f0 60%,#1b4052f0) padding-box,var(--edge) border-box}
+.awt{display:flex;justify-content:space-between;align-items:center;gap:10px}.awt h3{color:var(--lime);font-size:24px}
+.aww{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;margin:12px 0}.aww svg{width:64px}.aww .cd{display:block;font-size:30px;margin-bottom:4px;overflow-wrap:anywhere}.aww b{display:block;margin-top:2px;color:#e4ff6b}
+.aw ol{list-style:none;margin:0;padding:0}.aw li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #ffffff26}.aw li small{display:block;color:var(--dim)}
+.pick{padding:16px;border-radius:18px;background:#ffffff17;box-shadow:inset 0 0 0 1px #ffffff33;max-width:620px}.pick p{color:var(--dim);margin:4px 0 12px}
+.tva{flex:1;display:flex;flex-direction:column;padding:1.2em 1.4em 3.6em}.tva .tvs1{margin:0 0 .4em;font-size:2.4em}.tva .aws{flex:1;grid-template-columns:repeat(3,1fr);gap:1.5em;margin:0}
+.tva .aw{padding:1.6em 1.8em;border-radius:1.4em;display:flex;flex-direction:column}.tva .awt h3{font-size:2.5em}.tva .awt .tag{font-size:1.15em}
+.tva .aww{display:block;text-align:center;margin:2.2em 0 auto}.tva .aww svg{width:9.5em}.tva .aww .cd{font-size:4em;margin:.15em 0 .1em}.tva .aww span+span,.tva .aww b{font-size:1.55em}.tva li{font-size:1.4em;padding:.4em 0}.tva li small{font-size:.8em}
 /* ---- design layer: night glass, gradients in the logo's lime, soft depth ---- */
 :root{--ball:linear-gradient(112deg,#fbff62,#c9f42c 45%,#5fe08f);--card:#ffffff24;
 --glass:linear-gradient(150deg,#ffffff2b,#ffffff0d 46%,#8f7bff24);--edge:linear-gradient(140deg,#ffffff8c,#ffffff1f 38%,#c9f42c80);--rim:inset 0 1px 0 #ffffff4d,inset 0 0 0 1px #ffffff1f,0 14px 30px #02041466}
@@ -197,7 +207,7 @@ const D=[
 {id:'b1',n:'Beginner 1',c:3,p:{SS:'Reggie/Mark',DD:'Allen/Justin',KC:'Rommel/Ruben',RR:'Yosef/Elton'},g:[['SS','DD','Rommel','Yosef','Elton'],['KC','RR','Justin','Allen','Mark'],['SS','KC','Yosef','Justin','Elton'],['RR','DD','Rommel','Ruben','Mark'],['SS','RR','Justin','Allen','Rommel'],['KC','DD','Yosef','Mark','Elton']]},
 {id:'b2',n:'Beginner 2',c:4,p:{DD:'Nokie/Jean',KC:'Rhea/Dennis',RR:'Andrea/Reyann',SS:'KC/Kath'},g:[['DD','KC','KC','Andrea','Reyann'],['RR','SS','Jean','Nokie','Dennis'],['DD','RR','Rhea','Kath','KC'],['KC','SS','Reyann','Andrea','Nokie'],['DD','SS','Rhea','Dennis','Andrea'],['KC','RR','KC','Kath','Reyann']]}];
 const KO=[['s1','Semi-final 1','Rank 1','Rank 4'],['s2','Semi-final 2','Rank 2','Rank 3'],['br','2nd and 3rd runner-up game','Semi-final 1 loser','Semi-final 2 loser'],['fi','Championship','Semi-final 1 winner','Semi-final 2 winner']];
-const TABS=[['courts','Courts','<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M12 4v16M8 4v16M16 4v16"/>'],['mine','My games','<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>'],['games','Schedule','<path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/>'],['rankings','Rankings','<path d="M4 20v-7h4v7M10 20V5h4v15M16 20v-10h4v10"/>'],['teams','Teams','<circle cx="8" cy="9" r="3"/><circle cx="17" cy="9" r="3"/><path d="M2 20c0-4 3-6 6-6s6 2 6 6M16 14c4 0 6 2 6 6"/>']];
+const TABS=[['courts','Courts','<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M12 4v16M8 4v16M16 4v16"/>'],['mine','My games','<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>'],['games','Schedule','<path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/>'],['rankings','Rankings','<path d="M4 20v-7h4v7M10 20V5h4v15M16 20v-10h4v10"/>'],['teams','Awards','<path d="M7 4h10v5a5 5 0 0 1-10 0zM7 5H3c0 4 2 5 4 5M17 5h4c0 4-2 5-4 5M12 14v4M8 21h8"/>']];
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),num=v=>Number.isInteger(v)&&v>=0?v:null;
 const mem=(k,v)=>{try{if(v===undefined)return localStorage.getItem('pab-'+k);localStorage.setItem('pab-'+k,v)}catch{return null}};
 let M={},srv={},store=null,ready=false,org=false,tab='courts',div='int',me=mem('me')||'',open=null,draft=null,arm=false,busy={},shown=false;
@@ -256,9 +266,30 @@ const mygames=()=>{const d=D.find(d=>Object.values(d.p).some(p=>p.split('/').inc
   return{d,t,list:calc(d).ms.map(m=>({m,r:m.ta===t||m.tb===t?'Playing':m.ump===me?'Umpire':m.l1===me||m.l2===me?'Line duty':''})).filter(x=>x.r)}};
 const pass=my=>{const c=calc(my.d),r=c.R.find(x=>x.t===my.t),pl=c.ms.filter(m=>m.w&&(m.ta===my.t||m.tb===my.t)),w=pl.filter(m=>m.w===my.t).length;
   return`<div class="pass" id="pass"><img src="${LOGO}" alt=""><span>${T[my.t]}</span><span class="cd">${esc(me)}</span><span>${my.d.n}, Court ${my.d.c}. Partner ${esc(my.d.p[my.t].split('/').find(n=>n!==me))}</span><dl><div><dt>Won, lost</dt><dd>${w}–${pl.length-w}</dd></div><div><dt>Rank</dt><dd>${c.rr.some(m=>m.w)?c.R.indexOf(r)+1+' of 4':'–'}</dd></div><div><dt>Points</dt><dd>${pl.reduce((n,m)=>n+(m.ta===my.t?m.a:m.b),0)}</dd></div></dl></div>`};
+const tms=x=>x.ta&&x.tb?`${T[x.ta]} vs ${T[x.tb]}<br>`:'';
+/* Awards. Every pair plays five games, so totals are fair to compare.
+   Team: most wins, then most titles, then point difference, then points. Pair: most wins, then point difference, then points.
+   Partners share every score, so the best player is chosen by the organizer. */
+function awards(){const C=D.map(calc),ms=C.flatMap(c=>c.ms),n=ms.filter(m=>m.w).length;
+  const pairs=C.flatMap(c=>Object.keys(c.d.p).map(t=>{const o={t,d:c.d,name:c.d.p[t],sub:T[t]+', '+c.d.n,w:0,l:0,f:0,x:0,c:c.pod[0]===t?1:0};for(const m of c.ms)if(m.w&&(m.ta===t||m.tb===t)){m.w===t?o.w++:o.l++;const a=m.ta===t;o.f+=a?m.a:m.b;o.x+=a?m.b:m.a}return o}));
+  const teams=Object.keys(T).map(t=>pairs.filter(p=>p.t===t).reduce((o,p)=>{for(const k of['w','l','f','x','c'])o[k]+=p[k];return o},{t,name:T[t],w:0,l:0,f:0,x:0,c:0}));
+  for(const t of teams)t.sub=t.c?`${t.c} ${t.c===1?'title':'titles'}`:'';
+  const by=ks=>(a,b)=>{for(const k of ks){const d=k(b)-k(a);if(d)return d}return 0},tk=by([o=>o.w,o=>o.c,o=>o.f-o.x,o=>o.f]),pk=by([o=>o.w,o=>o.f-o.x,o=>o.f]);teams.sort(tk);pairs.sort(pk);
+  const top=(L,k)=>L.filter(o=>!k(L[0],o));const mvp=M.set?.mvp||'',mp=mvp&&pairs.find(p=>p.name.split('/').includes(mvp));
+  return{n,end:n===40,teams,pairs,bt:top(teams,tk),bp:top(pairs,pk),mvp:mp?mvp:'',mp}}
+const pm=o=>`${o.w} won, ${o.l} lost, ${o.f-o.x>0?'+':''}${o.f-o.x}`;
+const mvpPick=()=>{const A=awards(),nom=A.n?[...new Set([...A.bp,...A.pairs.filter(p=>p.c)])]:[],opt=p=>p.name.split('/').map(n=>`<option value="${esc(n)}"${n===A.mvp?' selected':''}>${esc(n)}, ${p.sub}</option>`).join('');
+  return`<div class="pick"><h3>Best player</h3><p>Partners share the same scores, so you choose this one. It shows on the TV and in Awards.</p><select id="mvp" aria-label="Choose the best player"><option value="">Not chosen yet</option>${nom.length?`<optgroup label="Best pair and champions">${nom.map(opt).join('')}</optgroup>`:''}<optgroup label="Everyone else">${D.flatMap(d=>Object.keys(d.p).map(t=>A.pairs.find(p=>p.t===t&&p.d===d))).filter(p=>!nom.includes(p)).map(opt).join('')}</optgroup></select></div>`};
+/* three award cards; also used on the TV */
+const awardCards=(tv)=>{const A=awards(),so=A.end?'':A.n?'Leading so far':'';
+  const list=(L,skip)=>L.filter(o=>!skip.includes(o)).slice(0,3).map((o,i)=>`<li><span>${skip.length+i+1}. ${esc(o.name)}${o.d?`<small>${o.sub}</small>`:''}</span><b>${o.w}–${o.l}</b></li>`).join('');
+  const card=(h,win,sub,st,li,note)=>`<div class="aw"><div class="awt"><h3>${h}</h3>${note?`<span class="tag">${note}</span>`:''}</div><div class="aww">${CUP}<div><span class="cd">${win}</span><span>${sub}</span>${st?`<b>${st}</b>`:''}</div></div>${li?`<ol>${li}</ol>`:''}</div>`;
+  const none=['No games yet','Shows after the first result','',''];
+  const t=A.n?[A.bt.map(o=>o.name).join(' and '),A.bt.length>1?'Tied':A.bt[0].sub,pm(A.bt[0]),list(A.teams,A.bt)]:none,p=A.n?[A.bp.map(o=>esc(o.name)).join(' and '),A.bp.length>1?'Tied':A.bp[0].sub,pm(A.bp[0]),list(A.pairs,A.bp)]:none;
+  return card('Best team',...t,so)+card('Best pair',...p,so)+card('Best player',A.mvp?esc(A.mvp):'To be chosen',A.mvp?`${A.mp.sub}, with ${esc(A.mp.name.split('/').find(n=>n!==A.mvp))}`:'The organizer picks the winner',A.mvp?pm(A.mp):'','','')};
 /* TV board: what is on court now, then every game still to come, then results */
 const board=(C,short)=>{const cur=C.map(c=>nowOf(c)||c.ms.find(m=>!m.w));
-  const row=(c,g,i,next)=>{const cl=s=>g.w&&g.w===(s?g.tb:g.ta)?'win':'',nm=s=>(s?g.tb:g.ta)?esc(who(g,s)[0]):esc(i>7?['SF1','SF2'][s]+(i===8?' loser':' winner'):who(g,s)[0]);
+  const row=(c,g,i,next)=>{const cl=s=>g.w&&g.w===(s?g.tb:g.ta)?'win':'',nm=s=>(s?g.tb:g.ta)?`${esc(who(g,s)[0])}<i>${who(g,s)[1]}</i>`:esc(i>7?['SF1','SF2'][s]+(i===8?' loser':' winner'):who(g,s)[0]);
     return`<div class="tvr${next?' nx':''}${!g.ta||!g.tb?' wait':''}"><span>${short[i]}</span><span class="${cl(0)}">${nm(0)}</span><span>${g.w?`${g.a}–${g.b}`:g.time?esc(g.time):g.ta&&g.tb&&when(c,g)?`<small>${when(c,g)}</small>`:'vs'}</span><span class="${cl(1)}">${nm(1)}</span></div>`};
   return`<div class="tvs1 cd">Now playing</div><div class="tvg">${C.map((c,k)=>{const m=cur[k];return`<div><h2><span>Court ${c.d.c} · ${c.d.n}</span>${m?(m.st?tag(m):'<span class="tag">Up next</span>'):'<span class="tag done">Finished</span>'}</h2>${m?court3(m)+`<div class="tvo">${m.label} · ${offic(m)}</div>`
       :`<div class="c3 champ"><div><b>Champion</b><span class="cd">${esc(c.d.p[c.pod[0]])}</span><b>${T[c.pod[0]]}</b></div>${CUP}</div><div class="tvo">1st runner-up ${esc(c.d.p[c.pod[1]])}${c.pod[2]?' · 2nd '+esc(c.d.p[c.pod[2]]):''}</div>`}</div>`}).join('')}</div>
@@ -279,8 +310,8 @@ courts(){const C=D.map(calc),done=C.flatMap(c=>c.ms).filter(m=>m.w).length;
     return`<button class="ct" data-g="${m.id}"><div><h3>Court ${c.d.c} · ${c.d.n}</h3>${tag(m)}</div>${court3(m)}<small class="dim">${m.label} · ${offic(m)}</small></button>`}).join('')}</div></section>
   <section><h2>Choose a screen</h2><div class="scr"><button data-t="tv"><b>TV standings</b>For the monitor or TV. Everyone watches.</button><button data-t="master"><b>Desktop control</b>Scores and queue for all four courts.</button><button data-t="phone"><b>Phone control</b>Scores and queue, one court at a time.</button></div><button class="go" data-copy>Copy results for Messenger</button></section>`},
 tv(){const C=D.map(calc),short=['1','2','3','4','5','6','SF1','SF2','3rd','Fin'],done=C.flatMap(c=>c.ms).filter(m=>m.w).length;
-  const page=tvm==='auto'?tvp:tvm;
-  return`<div class="tvb"><div class="tvh"><img src="${LOGO}" alt=""><h1>Pick a Balls Tournament</h1><i></i><span>${done} of 40 games played</span><span class="cd" data-clock>${clock()}</span><button data-mv aria-pressed="${moving}">${moving?'Players moving':'Players still'}</button><button data-snd aria-pressed="${snd}">${snd?'Sound on':'Sound off'}</button><button data-mode>${{auto:'Showing both',board:'Schedule only',stand:'Standings only'}[tvm]}</button><button data-full>Full screen</button><button data-t="courts">Exit</button></div>${page==='stand'?standings(C):board(C,short)}</div>`},
+  const page=tvm==='auto'?(done===40&&tvp==='board'?'award':tvp==='award'&&done<40?'board':tvp):tvm;
+  return`<div class="tvb"><div class="tvh"><img src="${LOGO}" alt=""><h1>Pick a Balls Tournament</h1><i></i><span>${done} of 40 games played</span><span class="cd" data-clock>${clock()}</span><button data-mv aria-pressed="${moving}">${moving?'Players moving':'Players still'}</button><button data-snd aria-pressed="${snd}">${snd?'Sound on':'Sound off'}</button><button data-mode>${{auto:'Showing all',board:'Schedule only',stand:'Standings only',award:'Awards only'}[tvm]}</button><button data-full>Full screen</button><button data-t="courts">Exit</button></div>${page==='award'?`<div class="tva"><div class="cd tvs1">${done===40?'Tournament awards':'Awards race'}</div><div class="aws">${awardCards(1)}</div></div>`:page==='stand'?standings(C):board(C,short)}</div>`},
 phone(){const C=D.map(calc),c=C.find(c=>c.d.id===pc)||C[0],n=nowOf(c),m=n||c.ms.find(m=>!m.w&&m.ta&&m.tb),q=c.ms.filter(x=>!x.w&&x!==m),fin=c.ms.filter(x=>x.w).reverse(),vs=x=>esc(who(x,0)[0])+' vs '+esc(who(x,1)[0]);
   const head=`<div class="ph"><img src="${LOGO}" alt=""><div><span class="cd">Phone control</span>${esc(statT)}</div><button data-t="courts">Exit</button></div>`;
   if(!org)return head+'<div class="pb"><h2>Turn on scoring first</h2><p class="dim" style="margin:8px 0 16px">Then you can call games to court and update scores.</p></div><div class="bot"><button class="go" data-score>Turn on scoring</button></div>';
@@ -290,8 +321,9 @@ phone(){const C=D.map(calc),c=C.find(c=>c.d.id===pc)||C[0],n=nowOf(c),m=n||c.ms.
   ${m?`<div class="til">${[0,1].map(s=>{const[p,t]=who(m,s),k=s?'b':'a',nm=`<span><b>${esc(p)}</b><small>${t}</small></span>`;return`<div>${live?`<button class="tl" data-m="${m.id}|${k}+" aria-label="Add a point to ${esc(p)}, now ${m[k]??0}">${nm}<span class="cd">${m[k]??0}</span><em>Tap to add 1</em></button><button class="mn" data-m="${m.id}|${k}-" aria-label="Take a point from ${esc(p)}">− 1</button>`:`<div class="tl">${nm}</div>`}</div>`}).join('')}</div>
     <p class="dim">${offic(m)}</p>${clash(m).length?`<p class="warn" style="margin-top:6px">${esc([...new Set(clash(m))].join(', '))} can’t officiate this game. Tap Edit to change.</p>`:''}
     ${m.st==='call'?`<div class="act"><button data-m="${m.id}|again">Call again</button><button data-m="${m.id}|back">Back to queue</button></div>`:''}`:podium(c)}
-  ${q.length?`<h3 style="margin-top:22px">Queue</h3>${q.map(x=>`<div class="q"><button data-g="${x.id}">${vs(x)}<small>${x.label}${when(c,x,1)?' · '+when(c,x,1):''}</small></button>${x.ta&&x.tb?`<button data-m="${x.id}|call"${n?' disabled':''}>Call</button>`:''}</div>`).join('')}`:''}
-  ${fin.length?`<h3 style="margin-top:22px">Results</h3>${fin.map(x=>`<div class="q"><button data-g="${x.id}">${vs(x)}<small>${x.label}</small></button><span class="cd" style="font-size:24px">${x.a}–${x.b}</span></div>`).join('')}`:''}</div>
+  ${q.length?`<h3 style="margin-top:22px">Queue</h3>${q.map(x=>`<div class="q"><button data-g="${x.id}">${vs(x)}<small>${tms(x)}${x.label}${when(c,x,1)?' · '+when(c,x,1):''}</small></button>${x.ta&&x.tb?`<button data-m="${x.id}|call"${n?' disabled':''}>Call</button>`:''}</div>`).join('')}`:''}
+  ${fin.length?`<h3 style="margin-top:22px">Results</h3>${fin.map(x=>`<div class="q"><button data-g="${x.id}">${vs(x)}<small>${tms(x)}${x.label}</small></button><span class="cd" style="font-size:24px">${x.a}–${x.b}</span></div>`).join('')}`:''}</div>
+  <div style="padding:0 12px 20px">${mvpPick()}</div>
   ${m?`<div class="bot"><button class="go" data-m="${m.id}|${live?'done':m.st==='call'?'start':'call'}">${live?'Finish game':m.st==='call'?'Start game':'Call to court '+c.d.c}</button><button data-g="${m.id}">Edit</button></div>`:''}`},
 master(){const C=D.map(calc);
   const head=`<div class="mh"><img src="${LOGO}" alt=""><h1>Desktop control</h1><span>${esc(statT)}</span><button data-goal>Game to ${goal()}</button><button data-voice aria-pressed="${voice}">${voice?'Voice calls on':'Voice calls off'}</button><button data-full>Full screen</button><button data-t="courts">Exit</button></div>`;
@@ -302,15 +334,15 @@ master(){const C=D.map(calc);
       ${[0,1].map(s=>{const[p,t]=who(m,s),k=s?'b':'a';return`<div class="side"><b>${esc(p)}<small>${t}</small></b>${m.st==='live'?`<button data-m="${m.id}|${k}-" aria-label="Take a point from ${esc(p)}">−</button><span class="cd">${m[k]??0}</span><button class="go" data-m="${m.id}|${k}+" aria-label="Add a point to ${esc(p)}">+</button>`:''}</div>`}).join('')}
       <small>${offic(m)}</small>${clash(m).length?`<p style="margin-top:6px;font-weight:700">${esc([...new Set(clash(m))].join(', '))} can’t officiate this game. Tap Edit to change.</p>`:''}
       <div class="act">${m.st==='live'?`<button class="go" data-m="${m.id}|done">Finish game</button>`:m.st==='call'?`<button class="go" data-m="${m.id}|start">Start game</button><button data-m="${m.id}|again">Call again</button><button data-m="${m.id}|back">Back to queue</button>`:`<button class="go" data-m="${m.id}|call">Call to court</button>`}<button data-g="${m.id}">Edit</button></div></div>`:c.pod[0]?podium(c):''}
-    ${q.length?`<h3>Queue</h3>${q.map(x=>`<div class="q"><button data-g="${x.id}">${vs(x)}<small>${x.label}${when(c,x,1)?' · '+when(c,x,1):''}</small></button>${x.ta&&x.tb?`<button data-m="${x.id}|call"${n?' disabled':''}>Call</button>`:''}</div>`).join('')}`:''}
-    ${fin.length?`<h3 style="margin-top:18px">Results</h3>${fin.map(x=>`<div class="q"><button data-g="${x.id}">${vs(x)}<small>${x.label}</small></button><span class="cd" style="font-size:24px">${x.a}–${x.b}</span></div>`).join('')}`:''}</div>`}).join('')}</div>`},
+    ${q.length?`<h3>Queue</h3>${q.map(x=>`<div class="q"><button data-g="${x.id}">${vs(x)}<small>${tms(x)}${x.label}${when(c,x,1)?' · '+when(c,x,1):''}</small></button>${x.ta&&x.tb?`<button data-m="${x.id}|call"${n?' disabled':''}>Call</button>`:''}</div>`).join('')}`:''}
+    ${fin.length?`<h3 style="margin-top:18px">Results</h3>${fin.map(x=>`<div class="q"><button data-g="${x.id}">${vs(x)}<small>${tms(x)}${x.label}</small></button><span class="cd" style="font-size:24px">${x.a}–${x.b}</span></div>`).join('')}`:''}</div>`}).join('')}</div><div style="padding:0 20px 32px">${mvpPick()}</div>`},
 mine(){const names=D.flatMap(d=>Object.values(d.p).flatMap(p=>p.split('/'))).sort(),my=mygames();
   return`<h2>My games and duties</h2><select id="me" aria-label="Choose your name" style="margin-top:14px;min-height:54px;font-size:18px"><option value="">Choose your name</option>${names.map(n=>`<option${n===me?' selected':''}>${n}</option>`).join('')}</select>${my?pass(my)+`<div class="duo">${my.list.map(x=>`<div><span class="role">${x.r}</span>${game(x.m)}</div>`).join('')}</div>`:'<p class="dim" style="margin-top:16px">Your games, umpire duties and line duties will show here. This phone remembers your name.</p>'}`},
 games(){const c=calc(D.find(d=>d.id===div));return`<div class="gh"><h2>Schedule</h2><span class="dim">Court ${c.d.c}</span></div>${chips()}<div class="duo"><section><h3>Round robin</h3>${c.rr.map(m=>game(m)).join('')}</section><section style="margin-top:0"><h3 style="margin-top:22px">Semi-finals and finals</h3>${c.k.map(m=>game(m)).join('')}</section></div>`},
 rankings(){const c=calc(D.find(d=>d.id===div));return`<h2>Rankings</h2>${chips()}${podium(c)}<div class="duo"><section><h3>Round robin</h3><table><thead><tr><th></th><th>Pair</th><th>Won</th><th>Lost</th><th>+/−</th></tr></thead><tbody>${c.R.map((r,i)=>`<tr><td class="cd">${c.rr.some(m=>m.w)?i+1:'–'}</td><td>${esc(c.d.p[r.t])}<small>${T[r.t]}</small></td><td>${r.w}</td><td>${r.l}</td><td>${r.f-r.x>0?'+':''}${r.f-r.x}</td></tr>`).join('')}</tbody></table><p class="dim" style="margin-top:10px"><small>Most wins first. If two pairs tie, the winner of their game ranks higher. If three or more tie, point difference decides, then points scored.</small></p></section>
   <section style="margin-top:0"><h3 style="margin-top:22px">Road to the championship</h3>${c.k.map(m=>game(m)).join('')}</section></div>`},
 teams(){const C=D.map(calc),S=Object.keys(T).map(t=>({t,w:C.flatMap(c=>c.ms).filter(m=>m.w===t).length,c:C.filter(c=>c.pod[0]===t).length})).sort((a,b)=>b.c-a.c||b.w-a.w);
-  return`<h2>Teams</h2><p class="dim" style="margin:6px 0 16px">Four teams, one pair in every division.</p><div class="courts">${S.map(s=>`<div class="tm"><div class="gh"><h3>${T[s.t]}</h3><b>${s.w} ${s.w===1?'win':'wins'}${s.c?` · ${s.c} ${s.c===1?'title':'titles'}`:''}</b></div>${D.map(d=>`<p><span class="dim">${d.n}</span><b>${esc(d.p[s.t])}</b></p>`).join('')}</div>`).join('')}</div>`}};
+  return`<h2>Awards</h2><div class="aws">${awardCards()}</div><p class="dim" style="margin:12px 0 28px"><small>Best team: most wins in all divisions, then most titles, then point difference. Best pair: most wins, then point difference. Every pair plays five games.</small></p><h2>Teams</h2><p class="dim" style="margin:6px 0 16px">Four teams, one pair in every division.</p><div class="courts">${S.map(s=>`<div class="tm"><div class="gh"><h3>${T[s.t]}</h3><b>${s.w} ${s.w===1?'win':'wins'}${s.c?` · ${s.c} ${s.c===1?'title':'titles'}`:''}</b></div>${D.map(d=>`<p><span class="dim">${d.n}</span><b>${esc(d.p[s.t])}</b></p>`).join('')}</div>`).join('')}</div>`}};
 const LOGO=document.querySelector('header img').src,clock=()=>new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
 let snd=mem('snd')==='1',ac=null;
 const tune=(f,gap=.16)=>{if(!snd)return;try{ac??=new(window.AudioContext||webkitAudioContext)();ac.resume();f.forEach((q,i)=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*gap;o.type='triangle';o.frequency.value=q;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.35,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+.7);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.75)})}catch{}};
@@ -386,7 +418,7 @@ function put(id,ch,o){M={...M,[id]:o};draw();
 function incoming(all){srv=all;const n={...all};for(const id in busy)n[id]={...(all[id]||M[id]),...busy[id].f,...busy[id].v};M=n;ready=true;
   if(open&&org&&draft&&!busy[open]){const m=find(open);for(const k of['a','b','st','time','ump','l1','l2']){if(document.activeElement?.id==='f-'+k)continue;draft[k]=m[k];const e=$('f-'+k)||$('s-'+k);if(e)e.value=m[k]??''}const f=document.querySelector('[data-fin]');if(f)f.textContent=draft.st==='done'?'Final. Close':'Finish game'}
   if(open&&!org&&$('dlg').open&&!$('lg'))sheet(open);
-  if(document.activeElement?.id!=='me')draw()}
+  if(!['me','mvp'].includes(document.activeElement?.id))draw()}
 
 /* ---- small 3D court engine: everything is a function of time, so redraws never interrupt a rally ---- */
 let camY=.5,drag=null,moving=mem('mv')?mem('mv')==='1':!matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -472,7 +504,7 @@ addEventListener('pointerdown',e=>{if(e.target.matches?.('canvas[data-cam]'))dra
 addEventListener('pointermove',e=>{if(drag){camY=drag[1]-(e.clientX-drag[0])*.009;paint()}});
 for(const n of['pointerup','pointercancel'])addEventListener(n,()=>drag=null);
 /* keep expected start times fresh */
-setInterval(()=>{if(['tv','courts','mine','games'].includes(tab)&&!$('dlg').open&&document.activeElement?.id!=='me')draw()},30000);
+setInterval(()=>{if(['tv','courts','mine','games'].includes(tab)&&!$('dlg').open&&!['me','mvp'].includes(document.activeElement?.id))draw()},30000);
 
 /* ---- where scores live: Claude link, your own Firebase site, or this phone ---- */
 /* #demo: sample scores to see the app in action; nothing is saved or shared */
@@ -510,7 +542,9 @@ async function scoring(on){if(on&&!ready){toast('Scores are still loading. Try a
 function results(){const L=['PICK A BALLS TOURNAMENT'];for(const d of D){const c=calc(d);L.push('',`${d.n.toUpperCase()} (Court ${d.c})`);
   if(c.pod[0])['Champion','1st runner-up','2nd runner-up','3rd runner-up'].forEach((n,i)=>{if(c.pod[i])L.push(`${n}: ${d.p[c.pod[i]]} (${T[c.pod[i]]})`)});
   else if(c.rr.some(m=>m.w))c.R.forEach((r,i)=>L.push(`${i+1}. ${d.p[r.t]} (${T[r.t]}) ${r.w}W-${r.l}L`));
-  c.ms.filter(m=>m.w).forEach(m=>L.push(`${m.label}: ${who(m,0)[0]} ${m.a}-${m.b} ${who(m,1)[0]}`));if(!c.ms.some(m=>m.w))L.push('No games played yet')}return L.join('\n')}
+  c.ms.filter(m=>m.w).forEach(m=>L.push(`${m.label}: ${who(m,0)[0]} ${m.a}-${m.b} ${who(m,1)[0]}`));if(!c.ms.some(m=>m.w))L.push('No games played yet')}
+  const A=awards();if(A.n){L.push('',A.end?'AWARDS':'LEADING SO FAR',`Best team: ${A.bt.map(o=>o.name).join(' and ')} (${pm(A.bt[0])})`,`Best pair: ${A.bp.map(o=>o.name+' of '+o.sub).join(' and ')} (${pm(A.bp[0])})`);if(A.mvp)L.push(`Best player: ${A.mvp} (${A.mp.sub})`)}
+  return L.join('\n')}
 
 /* ---- events ---- */
 const goTab=t=>{tab=t;last='';draw();stir();scrollTo(0,0);try{history.replaceState(null,'','#'+t)}catch{}};
@@ -521,7 +555,7 @@ addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)retu
   else if('score'in s){if(await scoring(true)&&open)sheet(open)}
   else if(s.m){const[id,a]=s.m.split('|');desk(id,a)}
   else if(s.c){pc=s.c;mem('court',pc);draw();scrollTo(0,0)}
-  else if('mode'in s){tvm={auto:'board',board:'stand',stand:'auto'}[tvm];mem('tv',tvm);swap=0;draw()}
+  else if('mode'in s){tvm={auto:'board',board:'stand',stand:'award',award:'auto'}[tvm];mem('tv',tvm);swap=0;draw()}
   else if('mv'in s){moving=!moving;slow=0;mem('mv',moving?'1':'0');draw()}
   else if('snd'in s){snd=!snd;mem('snd',snd?'1':'0');if(snd)tune([660,880]);draw()}
   else if('goal'in s){const to={11:15,15:21,21:11}[goal()],ch={...M.set,to};put('set',{to},ch)}
@@ -531,7 +565,7 @@ addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)retu
   else if('fin'in s){if(draft.st!=='done'){if(draft.a===null||draft.b===null)return toast('Enter both scores first.');if(draft.a===draft.b)return toast('The score is tied. A game needs a winner.');draft.st='done';push()}$('dlg').close()}
   else if('clr'in s){if(!arm){arm=true;b.textContent='Tap again to clear';return}draft.a=draft.b=null;draft.st='';push();sheet(open,true)}
   else if('copy'in s){try{await navigator.clipboard.writeText(results());toast('Copied. Paste it in Messenger.')}catch{toast('Copying is blocked in this browser.')}}});
-addEventListener('change',e=>{const t=e.target;if(t.id==='me'){me=t.value;mem('me',me);t.blur();draw()}else if(t.dataset.f){draft[t.dataset.f]=t.value.trim();warnC();push()}});
+addEventListener('change',e=>{const t=e.target;if(t.id==='mvp'){t.blur();put('set',{mvp:t.value},{...M.set,mvp:t.value});return toast(t.value?'Best player: '+t.value:'Best player cleared')}if(t.id==='me'){me=t.value;mem('me',me);t.blur();draw()}else if(t.dataset.f){draft[t.dataset.f]=t.value.trim();warnC();push()}});
 addEventListener('input',e=>{const k=e.target.dataset.s;if(k){const v=e.target.value.replace(/\D/g,'').slice(0,2);setScore(k,v===''?null:+v)}});
 $('dlg').addEventListener('close',()=>{open=null;document.body.append($('toast'))});
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
